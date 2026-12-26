@@ -1,0 +1,8 @@
+# How We Found It (contributor text, unverified)
+
+1. **Exact Reduction**: Starting from the literal Section 3 accounting of one-shot $n$-player Continuous Guts (arXiv:2208.02788), we expressed the expected payoff against independent opponent threshold laws $T_j \sim \mu_j$ ($j = 2, \dots, n$) with means $p_j = \mathbb{E}[T_j]$ and $G_j(x) = \mathbb{E}[\max(x, T_j)]$ as:
+   $$\mathbb{E}[\alpha(t_1, T_2, \dots, T_n)] = \sum_{j=2}^n (1 - p_j) - 2 - (n - 1)(1 - t_1) + 2 t_1 \prod_{j=2}^n p_j + 2n \int_{t_1}^1 \prod_{j=2}^n G_j(x)\,dx.$$
+2. **Adversary Probe**: Numerical optimization over pure and independent 2-point mixed opponent strategies for $n = 4, 5, 6, 8, 10$ consistently converged to $0$.
+3. **Jensen Reduction**: Because $G_j(x) = \mathbb{E}[\max(x, T_j)] \ge \max(x, p_j)$ pointwise, independent opponent mixing never lowers player 1's payoff below the pure profile $(p_2, \dots, p_n)$.
+4. **Universal Pure-Threshold Response**: Choosing $t_1 = \bar{p} = \frac{1}{n-1}\sum_{j=2}^n p_j$ cancels all linear terms identically. Splitting $[\bar{p}, 1]$ at the sorted thresholds $c_{i+1} = \max(\bar{p}, q_i)$, comparing each subinterval integral to the telescoping difference of $g(x) = x \prod_j \max(x, q_j)$ via $(i+1)(b-a)a^i \le b^{i+1} - a^{i+1}$, summing by parts, and applying the Weierstrass product inequality yields $\alpha(\bar{p}, p_2, \dots, p_n) \ge 0$ for every $n \ge 2$ without casework or derivatives.
+5. **Formalization**: Formalized completely in Lean 4 (`v4.38.0-rc2`) + Mathlib4 with literal game definitions, all 4 calibration theorems, zero `sorry`, and only standard axioms `[propext, Classical.choice, Quot.sound]`.

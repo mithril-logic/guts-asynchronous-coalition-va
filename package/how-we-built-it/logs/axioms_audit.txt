@@ -1,0 +1,6 @@
+'GutsVa.VA_eq_zero_ge_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GutsVa.VA_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GutsVa.calibration_n3_case1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GutsVa.calibration_n3_case2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GutsVa.calibration_n3_case3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GutsVa.calibration_prop33_sym_nash' depends on axioms: [propext, Classical.choice, Quot.sound]

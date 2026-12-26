@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this formal proof, please cite this repository and Buck et al. (arXiv:2412.19855)."
+title: "Continuous Guts: kernel-checked proof that VA(n) = 0 for every n >= 4"
+version: "1.0"
+date-released: "2026-12-26"
+url: "https://github.com/mithril-logic/guts-asynchronous-coalition-va"
+repository-code: "https://github.com/mithril-logic/guts-asynchronous-coalition-va"
+license: ["MIT", "CC-BY-4.0"]
+authors:
+  - name: "lordmaster (mithril-logic)"
+    alias: mithril-logic
+    website: "https://github.com/mithril-logic"
+keywords: ["Guts poker", "asynchronous coalition", "Lean 4", "formal proof"]

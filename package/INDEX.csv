@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+guts-n-player-asynchronous-coalition,VA(n) for all n >= 4,0 (Lean 4 formal proof),open conjecture (proved n=3 only),2026-12-26T09:42:50Z,object/guts_va/GutsVa/Main.lean,07fd72c69d56fd9f248d7f72b9897fcf989bb4c6c18be3263615db01770e41d4
